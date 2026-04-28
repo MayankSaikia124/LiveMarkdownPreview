@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Markdown Previewer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Marked.js for Markdown parsing -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <!-- DOMPurify for sanitizing HTML -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.0.6/purify.min.js"></script>
+    <!-- html2pdf.js for PDF export -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Live Markdown Previewer</h1>
+        <div class="controls">
+            <button id="copy-btn">Copy HTML</button>
+            <button id="pdf-btn">Download PDF</button>
+        </div>
+    </header>
+    <main class="container">
+        <section class="editor-pane">
+            <textarea id="markdown-input" placeholder="Type your Markdown here..."></textarea>
+        </section>
+        <section class="preview-pane">
+            <div id="preview-output"></div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
